@@ -13,20 +13,38 @@
 // }
 
 
-using System;
+// using System;
+
+// class Program
+// {
+//     static void Main()
+//     {
+//         int i = 20;
+
+//         while (i >= 10)
+//         {
+//             Console.WriteLine(i);
+//             i--;
+//         }
+
+//         Console.WriteLine("Старт!");
+//     }
+// }
+
 
 class Program
 {
     static void Main()
     {
-        int i = 20;
+        int i = 1;
+        int sum = 0;
 
-        while (i >= 10)
+        while (i <= 20)
         {
-            Console.WriteLine(i);
-            i--;
+            sum += i;
+            i++;
         }
 
-        Console.WriteLine("Старт!");
+        Console.WriteLine($"Сумма: {sum}");
     }
 }
