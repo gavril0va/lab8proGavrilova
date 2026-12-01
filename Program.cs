@@ -32,19 +32,42 @@
 // }
 
 
+// class Program
+// {
+//     static void Main()
+//     {
+//         int i = 1;
+//         int sum = 0;
+
+//         while (i <= 20)
+//         {
+//             sum += i;
+//             i++;
+//         }
+
+//         Console.WriteLine($"Сумма: {sum}");
+//     }
+// }
+
+using System;
+
 class Program
 {
     static void Main()
     {
         int i = 1;
-        int sum = 0;
+        int count = 0;
 
-        while (i <= 20)
+        while (i <= 30)
         {
-            sum += i;
+            if (i % 2 == 0)
+            {
+                count++;
+            }
+
             i++;
         }
 
-        Console.WriteLine($"Сумма: {sum}");
+        Console.WriteLine($"Количество чисел: {count}");
     }
 }
