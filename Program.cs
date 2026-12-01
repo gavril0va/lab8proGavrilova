@@ -48,6 +48,28 @@
 //         Console.WriteLine($"Сумма: {sum}");
 //     }
 // }
+// using System;
+
+// class Program
+// {
+//     static void Main()
+//     {
+//         int i = 1;
+//         int count = 0;
+
+//         while (i <= 30)
+//         {
+//             if (i % 2 == 0)
+//             {
+//                 count++;
+//             }
+
+//             i++;
+//         }
+
+//         Console.WriteLine($"Количество чисел: {count}");
+//     }
+// }
 
 using System;
 
@@ -55,19 +77,22 @@ class Program
 {
     static void Main()
     {
-        int i = 1;
+        int sum = 0;
         int count = 0;
 
-        while (i <= 30)
-        {
-            if (i % 2 == 0)
-            {
-                count++;
-            }
+        Console.Write("Введите число (0 — завершить): ");
+        int number = int.Parse(Console.ReadLine() ?? "");
 
-            i++;
+        while (number != 0)
+        {
+            sum += number;
+            count++;
+
+            Console.Write("Введите следующее число (0 — завершить): ");
+            number = int.Parse(Console.ReadLine() ?? "");
         }
 
+        Console.WriteLine($"Сумма введённых чисел: {sum}");
         Console.WriteLine($"Количество чисел: {count}");
     }
 }
