@@ -96,31 +96,49 @@
 //         Console.WriteLine($"Количество чисел: {count}");
 //     }
 // }
+// using System;
+
+// class Program
+// {
+//     static void Main()
+//     {
+//         int positiveSum = 0;
+//         int positiveCount = 0;
+
+//         Console.Write("Введите число (0 — завершить): ");
+//         int number = int.Parse(Console.ReadLine() ?? "");
+
+//         while (number != 0)
+//         {
+//             if (number > 0)
+//             {
+//                 positiveSum += number;
+//                 positiveCount++;
+//             }
+
+//             Console.Write("Введите следующее число (0 — завершить): ");
+//             number = int.Parse(Console.ReadLine() ?? "");
+//         }
+
+//         Console.WriteLine($"Сумма положительных чисел: {positiveSum}");
+//         Console.WriteLine($"Количество положительных чисел: {positiveCount}");
+//     }
+// }
 using System;
 
 class Program
 {
     static void Main()
     {
-        int positiveSum = 0;
-        int positiveCount = 0;
+        int i = 1;
+        int sum = 0;
 
-        Console.Write("Введите число (0 — завершить): ");
-        int number = int.Parse(Console.ReadLine() ?? "");
-
-        while (number != 0)
+        while (i <= 5)
         {
-            if (number > 0)
-            {
-                positiveSum += number;
-                positiveCount++;
-            }
-
-            Console.Write("Введите следующее число (0 — завершить): ");
-            number = int.Parse(Console.ReadLine() ?? "");
+            sum += i;
+            i++;
         }
 
-        Console.WriteLine($"Сумма положительных чисел: {positiveSum}");
-        Console.WriteLine($"Количество положительных чисел: {positiveCount}");
+        Console.WriteLine($"Сумма: {sum}");
     }
 }
